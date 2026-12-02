@@ -1,0 +1,45 @@
+﻿COMMAND: Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors | Format-List
+
+
+Name                      : 13th Gen Intel(R) Core(TM) i7-13620H
+NumberOfCores             : 10
+NumberOfLogicalProcessors : 16
+
+
+
+
+COMMAND: Get-CimInstance Win32_ComputerSystem | Select-Object @{N="Total RAM (GB)";E={[math]::Round($_.TotalPhysicalMemory/1GB,2)}} | Format-List
+
+
+Total RAM (GB) : 15.71
+
+
+
+
+COMMAND: Get-PhysicalDisk | Select-Object FriendlyName, MediaType, @{N="Size (GB)";E={[math]::Round($_.Size/1GB,2)}} | Format-Table -AutoSize
+
+FriendlyName MediaType Size (GB)
+------------ --------- ---------
+RS512GSSD710 SSD          476.94
+
+
+
+COMMAND: Get-CimInstance Win32_VideoController | Select-Object Name | Format-List
+
+
+Name : Intel(R) UHD Graphics
+
+Name : NVIDIA GeForce RTX 3050 6GB Laptop GPU
+
+
+
+
+COMMAND: Get-CimInstance Win32_BaseBoard | Select-Object Manufacturer, Product | Format-List
+
+
+Manufacturer : RPL
+Product      : CTE_NB_NL160P1G_RTH
+
+
+
+

@@ -1,0 +1,4 @@
+﻿cpu_model,socket,cores,threads,base_clock,fits_your_board
+Intel Core i7-13620H,soldered,10,16,2.4 GHz,yes
+Intel Core i5-13420H,FCBGA1744,8,12,2.1 GHz,no
+Intel Core i7-13700K,LGA1700,16,24,3.4 GHz,no

@@ -1,0 +1,56 @@
+﻿DAY 2 - BOARD CARD (Acer Nitro NL16-71G)
+
+COMMAND: Get-CimInstance Win32_ComputerSystem | Select-Object Manufacturer, Model | Format-List
+
+
+Manufacturer : Acer
+Model        : Nitro NL16-71G
+
+
+
+
+COMMAND: Get-CimInstance Win32_BaseBoard | Select-Object Manufacturer, Product | Format-List
+
+
+Manufacturer : RPL
+Product      : CTE_NB_NL160P1G_RTH
+
+
+
+
+COMMAND: Get-CimInstance Win32_BIOS | Select-Object Manufacturer, SMBIOSBIOSVersion, ReleaseDate | Format-List
+
+
+Manufacturer      : Insyde Corp.
+SMBIOSBIOSVersion : V1.19
+ReleaseDate       : 12-06-2026 05:30:00
+
+
+
+
+COMMAND: Get-PnpDevice -PresentOnly | Where-Object { $_.FriendlyName -match "LPC|SMBus" } | Select-Object FriendlyName, InstanceId | Format-List
+
+
+FriendlyName : Intel(R) SMBus - 51A3
+InstanceId   : PCI\VEN_8086&DEV_51A3&SUBSYS_187D1025&REV_01\3&11583659&0&FC
+
+FriendlyName : Intel(R) LPC Controller - 519D
+InstanceId   : PCI\VEN_8086&DEV_519D&SUBSYS_187D1025&REV_01\3&11583659&0&F8
+
+
+
+
+--- FROM MAKER'S PUBLIC SUPPORT PAGE ---
+Source: https://www.acer.com/ae-en/laptops/nitro/nitro-lite/pdp/NH.DAGEM.002
+Form factor: 16-inch laptop (16:10 display), per Acer's spec page. Acer does not publish a mainboard size standard.
+Chipset: Acer's page does not name a chipset.
+
+--- CHIPSET FROM THIS PC (Windows device list) ---
+Intel Raptor Lake PCH, shown by device IDs DEV_519D (LPC/eSPI controller) and DEV_51A3 (SMBus).
+
+--- SUMMARY ---
+Motherboard maker: RPL
+Motherboard model: CTE_NB_NL160P1G_RTH (in Acer Nitro NL16-71G)
+Form factor: 16-inch laptop (16:10 display); Acer does not publish a mainboard size standard
+Chipset: Intel Raptor Lake PCH (DEV_519D LPC/eSPI, DEV_51A3 SMBus); Acer's page does not name a chipset
+BIOS/UEFI: Insyde Corp. V1.19, release date 12 June 2026

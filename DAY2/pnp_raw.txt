@@ -1,0 +1,37 @@
+﻿
+Class                 FriendlyName                                                   
+-----                 ------------                                                   
+                      USB4 Virtual power coordination device                         
+AudioEndpoint         Speakers (Realtek(R) Audio)                                    
+AudioProcessingObject Realtek Audio Effects Component                                
+AudioProcessingObject Realtek Audio Effects Component (INT)                          
+HIDClass              HID-compliant wireless radio controls                          
+MEDIA                 Intel® Smart Sound Technology for Bluetooth® Audio             
+MEDIA                 Intel® Smart Sound Technology for USB Audio                    
+MEDIA                 NVIDIA High Definition Audio                                   
+MEDIA                 NVIDIA Virtual Audio Device (Wave Extensible) (WDM)            
+MEDIA                 Realtek(R) Audio                                               
+Net                   Microsoft Wi-Fi Direct Virtual Adapter                         
+Net                   Microsoft Wi-Fi Direct Virtual Adapter #2                      
+Net                   Realtek 8852BE Wireless LAN WiFi 6 PCI-E NIC                   
+Net                   Realtek PCIe GbE Family Controller                             
+NvModuleTracker       NvModuleTracker Device                                         
+SCSIAdapter           Standard NVM Express Controller                                
+SoftwareComponent     Intel(R) Management Engine WMI Provider                        
+SoftwareComponent     Realtek Audio Universal Service                                
+SoftwareDevice        Wi-Fi                                                          
+System                High Definition Audio Controller                               
+System                Intel(R) LPC Controller - 519D                                 
+System                Intel(R) Management Engine Interface #1                        
+System                Intel(R) SMBus - 51A3                                          
+System                Intel(R) SPI (flash) Controller - 51A4                         
+USB                   Intel(R) USB 3.10 eXtensible Host Controller - 1.20 (Microsoft)
+USB                   Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)
+USB                   USB Composite Device                                           
+USB                   USB Root Hub (USB 3.0)                                         
+USB                   USB Root Hub (USB 3.0)                                         
+USB                   USB4 Root Router (1.0)                                         
+USB                   USB4(TM) Host Router (Microsoft)                               
+
+
+

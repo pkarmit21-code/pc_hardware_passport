@@ -1,0 +1,46 @@
+﻿SLOT USAGE MAP - Acer Nitro NL16-71G (laptop not opened)
+
+COMMAND: Get-CimInstance Win32_PhysicalMemoryArray | Select-Object MemoryDevices | Format-List
+
+
+MemoryDevices : 2
+
+
+
+
+COMMAND: Get-CimInstance Win32_PhysicalMemory | Select-Object DeviceLocator, BankLabel, Capacity | Format-List
+
+
+DeviceLocator : Controller0-ChannelA-DIMM0
+BankLabel     : BANK 0
+Capacity      : 8589934592
+
+DeviceLocator : Controller1-ChannelA
+BankLabel     : BANK 0
+Capacity      : 8589934592
+
+
+
+
+COMMAND: Get-PhysicalDisk | Select-Object FriendlyName, BusType | Format-List
+
+
+FriendlyName : RS512GSSD710
+BusType      : NVMe
+
+
+
+
+COMMAND: Get-CimInstance Win32_SystemSlot | Select-Object SlotDesignation, CurrentUsage | Format-List
+
+Task Manager > Performance > Memory: 16.0 GB DDR5, 4800 MT/s, Slots used 2 of 2, Form factor SODIMM
+Screenshot evidence: memory_tab.png
+
+--- SLOT MAP ---
+RAM slot 1 (Controller0-ChannelA-DIMM0): USED, 8 GB | evidence: Win32_PhysicalMemory output above; Task Manager Slots used 2 of 2, SODIMM
+RAM slot 2 (Controller1-ChannelA): USED, 8 GB | evidence: Win32_PhysicalMemory output above; Task Manager Slots used 2 of 2, SODIMM
+RAM free slots: none | evidence: MemoryDevices = 2 and Task Manager shows 2 of 2 slots used
+M.2 slot 1: USED by RS512GSSD710, NVMe | evidence: Get-PhysicalDisk BusType = NVMe
+M.2 slot 2: unknown | evidence: not shown by software; one third-party review (laptopmedia.com) lists a single 2280 M.2 slot for NL16-71G
+SATA ports: unknown | evidence: no SATA data in the command output; not confirmed by a maker manual page
+PCIe slots: unknown | evidence: Win32_SystemSlot returned no data on this laptop
