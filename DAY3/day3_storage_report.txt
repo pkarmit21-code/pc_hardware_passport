@@ -1,0 +1,17 @@
+﻿DAY 3 - STORAGE REPORT
+
+COMMAND: Get-PhysicalDisk | Select-Object FriendlyName, MediaType, BusType, Size, HealthStatus | Format-List
+
+
+FriendlyName : RS512GSSD710
+MediaType    : SSD
+BusType      : NVMe
+Size         : 512110190592
+HealthStatus : Healthy
+
+
+
+
+--- SUMMARY ---
+Model: RS512GSSD710 | Capacity: 476.94 GB | Type: SSD | Interface: NVMe | Health: Healthy
+Note: 476.94 GB is how Windows counts (binary GB); the maker's 512 GB is the same size counted in decimal.

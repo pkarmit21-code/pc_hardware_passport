@@ -1,0 +1,17 @@
+﻿DAY 3 - RAM PRESSURE PROOF | Total RAM: 15.71 GB
+
+=== IDLE (2026-12-02T14:46:38) ===
+COMMAND: Get-Counter '\Memory\Available MBytes','\Memory\Pages/sec' -SampleInterval 2 -MaxSamples 5
+Available: 5898 MB | Pages/sec: 15.9 | Memory used: 63.3 %
+Available: 5902 MB | Pages/sec: 1 | Memory used: 63.3 %
+Available: 5923 MB | Pages/sec: 0 | Memory used: 63.2 %
+Available: 5913 MB | Pages/sec: 2.5 | Memory used: 63.2 %
+Available: 5916 MB | Pages/sec: 0.5 | Memory used: 63.2 %
+
+=== LOAD (above 80 percent) (2026-12-02T14:49:43) ===
+COMMAND: Get-Counter '\Memory\Available MBytes','\Memory\Pages/sec' -SampleInterval 2 -MaxSamples 5
+Available: 5354 MB | Pages/sec: 0.5 | Memory used: 66.7 %
+Available: 5397 MB | Pages/sec: 22.4 | Memory used: 66.5 %
+Available: 5398 MB | Pages/sec: 0.5 | Memory used: 66.4 %
+Available: 5398 MB | Pages/sec: 0 | Memory used: 66.4 %
+Available: 5394 MB | Pages/sec: 1.5 | Memory used: 66.5 %

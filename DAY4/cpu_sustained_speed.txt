@@ -1,0 +1,18 @@
+﻿DAY 4 - CPU SUSTAINED SPEED
+CPU: 13th Gen Intel(R) Core(TM) i7-13620H | Logical processors loaded: 16 | Clock reported by Windows: 2400 MHz
+Method: all cores at full load for 5 minutes, reading taken every 60 s.
+COMMAND: (Get-Counter '\Processor Information(_Total)\% Processor Performance').CounterSamples.CookedValue
+Effective MHz = Windows-reported MHz x % Processor Performance / 100
+
+0 s (before load, idle) | % Processor Performance: 75.6 | Effective speed: 1814 MHz
+60 s (full load) | % Processor Performance: 102.5 | Effective speed: 2459 MHz
+120 s (full load) | % Processor Performance: 101.7 | Effective speed: 2442 MHz
+180 s (full load) | % Processor Performance: 101.3 | Effective speed: 2432 MHz
+240 s (full load) | % Processor Performance: 103.3 | Effective speed: 2478 MHz
+300 s (full load) | % Processor Performance: 102.1 | Effective speed: 2451 MHz
+Load stopped. Jobs remaining: 0
+
+
+
+
+CONCLUSION: Under 5 minutes of full load on all 16 logical processors, the effective speed stayed between 2432 and 2478 MHz (about 101 to 103 percent of the 2400 MHz Windows reports) with no downward trend, so the cooling held the CPU clock steady. Limits: the first load reading is at 60 s, so any short early boost is not recorded, and the figure averages all cores including the efficiency cores. No temperature was measured.

@@ -1,0 +1,12 @@
+﻿DAY 3 - STORAGE SPEED PROOF
+Main drive: C: (NVMe SSD) | Free before test: 244.37 GB
+
+COMMAND: fsutil file createnew test1gb.bin 1073741824
+COMMAND: Measure-Command { Copy-Item test1gb.bin copy1gb.bin }
+Run 1: 0.797 seconds -> 1024 / 0.797 = 1284.5 MB/s
+Run 2: 0.84 seconds -> 1024 / 0.84 = 1218.6 MB/s
+Run 3: 0.655 seconds -> 1024 / 0.655 = 1563.8 MB/s
+Average: 1355.6 MB/s
+Note: copy is on the same drive and may be helped by Windows caching, so this is a rough figure.
+Cleanup: test files deleted (test folder still exists: False); free space now: 244.37 GB
+Rounding note: MB/s was calculated from the unrounded time, so it can differ slightly from 1024 divided by the rounded seconds shown.
