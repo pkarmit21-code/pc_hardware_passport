@@ -1,0 +1,56 @@
+﻿COMMAND: Get-CimInstance Win32_PhysicalMemory | Select-Object DeviceLocator, BankLabel, Capacity, SMBIOSMemoryType, Speed, Manufacturer, PartNumber | Format-List
+
+
+DeviceLocator    : Controller0-ChannelA-DIMM0
+BankLabel        : BANK 0
+Capacity         : 8589934592
+SMBIOSMemoryType : 34
+Speed            : 4800
+Manufacturer     : SCY Technology
+PartNumber       : SM5S530AA8EMC       
+
+DeviceLocator    : Controller1-ChannelA
+BankLabel        : BANK 0
+Capacity         : 8589934592
+SMBIOSMemoryType : 34
+Speed            : 4800
+Manufacturer     : Micron Technology
+PartNumber       : MTC4C10163S1SC48BA1 
+
+
+
+
+COMMAND: Get-PhysicalDisk | Select-Object FriendlyName, MediaType, BusType, Size, HealthStatus | Format-List
+
+
+FriendlyName : RS512GSSD710
+MediaType    : SSD
+BusType      : NVMe
+Size         : 512110190592
+HealthStatus : Healthy
+
+
+
+
+COMMAND: Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors | Format-List
+
+
+Name                      : 13th Gen Intel(R) Core(TM) i7-13620H
+NumberOfCores             : 10
+NumberOfLogicalProcessors : 16
+
+
+
+
+COMMAND: Get-CimInstance Win32_VideoController | Select-Object Name, DriverVersion | Format-List
+
+
+Name          : Intel(R) UHD Graphics
+DriverVersion : 32.0.101.5972
+
+Name          : NVIDIA GeForce RTX 3050 6GB Laptop GPU
+DriverVersion : 32.0.15.5629
+
+
+
+

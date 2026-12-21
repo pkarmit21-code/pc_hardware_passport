@@ -1,0 +1,2 @@
+﻿COMMAND: Compare-Object (Get-Content before_inventory.txt) (Get-Content after_inventory.txt)
+(no output - the files are identical: nothing changed)

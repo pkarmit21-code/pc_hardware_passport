@@ -1,0 +1,5 @@
+﻿item,fits,evidence_file
+16 GB DDR5 stick,no,day3_ram_report.txt;slot_usage_map.txt
+Extra NVMe M.2 SSD,no,slot_usage_map.txt
+3.5-inch HDD,no,day2_board_card.txt;slot_usage_map.txt
+PCIe graphics card,no,slot_usage_map.txt;day2_board_card.txt
